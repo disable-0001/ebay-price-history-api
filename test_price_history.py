@@ -18,3 +18,8 @@ assert [r["note"] for r in rows] == ["newest 500 listings", "few sales", "few sa
 assert h.change(rows)[2] == 20.0  # The month with 3 sales does not count.
 assert h.svg(rows, "a < b & c").count("<rect") == 5 and "a &lt; b &amp; c" in h.svg(rows, "a < b & c")
 print("ok")
+
+# The copy in the skill must stay the same.
+import pathlib
+here = pathlib.Path(__file__).parent
+assert (here / "price_history.py").read_text(encoding="utf-8") == (here / "skills/ebay-price-history/scripts/price_history.py").read_text(encoding="utf-8")

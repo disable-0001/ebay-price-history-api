@@ -112,6 +112,14 @@ These are different watches, so the difference is not a discount rate.
 
 For a few products, Terapeak is enough and costs nothing for many sellers.
 
+## Agent skill and Apify Actor
+
+For Claude Code, Codex, Cursor and other agents that read `SKILL.md` files: `npx skills add disable-0001/ebay-price-history-api`.
+Then ask: "Did the price of LEGO 75192 go up on eBay in the last two years?"
+
+Without code: the [Apify Actor](https://apify.com/barcodesgg/ebay-sold-prices) has the output "Price history" and exports CSV, Excel or JSON.
+The data of this page is also a [Kaggle data set](https://www.kaggle.com/datasets/reactivesystemssl/ebay-price-history-2024-2026).
+
 ## Cost and limits
 
 An account has 200 sold searches a day. Paid plans start at EUR 19 a month for 6,000 calls: [plans](https://barcodes.gg/pricing). A `503` answer costs nothing, and the script tries again.
